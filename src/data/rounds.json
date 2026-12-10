@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T06:09:00.127Z",
+  "fetchedAt": "2026-12-10T06:11:04.708Z",
   "source": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html",
   "rounds": [
     {
@@ -7748,6 +7748,32 @@
       "roundType": "Provincial Nominee Program",
       "invitationsIssued": 717,
       "crsScore": 688,
+      "distribution": {
+        "range601_1200": 779,
+        "range501_600": 46437,
+        "range491_500": 11233,
+        "range481_490": 12618,
+        "range471_480": 15352,
+        "range461_470": 14302,
+        "range451_460": 12932,
+        "range441_450": 11828,
+        "range431_440": 11329,
+        "range421_430": 10270,
+        "range411_420": 9932,
+        "range401_410": 9817,
+        "range351_400": 45586,
+        "range301_350": 16290,
+        "range0_300": 7097,
+        "total": 235802,
+        "asOfDate": "December 6, 2026"
+      }
+    },
+    {
+      "number": 458,
+      "date": "2026-12-09",
+      "roundType": "Canadian Experience Class",
+      "invitationsIssued": 6000,
+      "crsScore": 550,
       "distribution": {
         "range601_1200": 779,
         "range501_600": 46437,
