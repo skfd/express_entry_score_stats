@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T06:10:45.254Z",
+  "fetchedAt": "2026-12-17T06:08:16.445Z",
   "source": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html",
   "rounds": [
     {
@@ -7800,6 +7800,32 @@
       "roundType": "Skilled Military Recruits, 2026-Version 1",
       "invitationsIssued": 2,
       "crsScore": 367,
+      "distribution": {
+        "range601_1200": 589,
+        "range501_600": 44212,
+        "range491_500": 11333,
+        "range481_490": 12741,
+        "range471_480": 15459,
+        "range461_470": 14353,
+        "range451_460": 13022,
+        "range441_450": 11861,
+        "range431_440": 11422,
+        "range421_430": 10415,
+        "range411_420": 10100,
+        "range401_410": 9977,
+        "range351_400": 45479,
+        "range301_350": 16253,
+        "range0_300": 7042,
+        "total": 234258,
+        "asOfDate": "December 13, 2026"
+      }
+    },
+    {
+      "number": 460,
+      "date": "2026-12-16",
+      "roundType": "French-Language proficiency 2026-Version 2",
+      "invitationsIssued": 3000,
+      "crsScore": 424,
       "distribution": {
         "range601_1200": 589,
         "range501_600": 44212,
